@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="GlowLux – Your premium destination for luxury lipsticks, makeup, soaps, and shampoos. Discover beauty that speaks for itself." />
+    <title>GlowLux – Premium Cosmetics & Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">✦</span>GlowLux
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#lipsticks" class="nav-link">Lipsticks</a></li>
+                <li><a href="#makeup" class="nav-link">Makeup</a></li>
+                <li><a href="#soaps" class="nav-link">Soaps</a></li>
+                <li><a href="#shampoos" class="nav-link">Shampoos</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="hero_banner.png" alt="GlowLux Hero Banner" class="hero-img" />
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline">✦ Luxury Beauty Redefined</p>
+            <h1 class="hero-title">Glow Like<br /><em>Never Before</em></h1>
+            <p class="hero-subtitle">Discover our curated collection of premium cosmetics crafted for the modern beauty
+                lover. From bold lips to radiant skin — beauty that empowers.</p>
+            <div class="hero-btns">
+                <a href="#lipsticks" class="btn btn-primary">Shop Now</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Products</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Cruelty Free</span></div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll to Explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE STRIP ===== -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>✦ FREE SHIPPING ON ORDERS ABOVE ₹999</span>
+            <span>✦ 100% CRUELTY FREE PRODUCTS</span>
+            <span>✦ DERMATOLOGIST TESTED</span>
+            <span>✦ BUY 2 GET 1 FREE THIS WEEK</span>
+            <span>✦ VEGAN FRIENDLY FORMULAS</span>
+            <span>✦ FREE SHIPPING ON ORDERS ABOVE ₹999</span>
+            <span>✦ 100% CRUELTY FREE PRODUCTS</span>
+            <span>✦ DERMATOLOGIST TESTED</span>
+            <span>✦ BUY 2 GET 1 FREE THIS WEEK</span>
+            <span>✦ VEGAN FRIENDLY FORMULAS</span>
+        </div>
+    </div>
+
+    <!-- ===== CATEGORIES GRID ===== -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Browse By Category</p>
+                <h2 class="section-title">Find Your Perfect<br />Beauty Match</h2>
+            </div>
+            <div class="categories-grid">
+                <a href="#lipsticks" class="category-card cat-lipstick">
+                    <div class="cat-icon">💄</div>
+                    <h3>Lipsticks</h3>
+                    <p>30+ Shades</p>
+                </a>
+                <a href="#makeup" class="category-card cat-makeup">
+                    <div class="cat-icon">🎨</div>
+                    <h3>Makeup</h3>
+                    <p>Full Face Collection</p>
+                </a>
+                <a href="#soaps" class="category-card cat-soap">
+                    <div class="cat-icon">🧼</div>
+                    <h3>Soaps</h3>
+                    <p>Natural & Organic</p>
+                </a>
+                <a href="#shampoos" class="category-card cat-shampoo">
+                    <div class="cat-icon">🧴</div>
+                    <h3>Shampoos</h3>
+                    <p>Hair Care Range</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LIPSTICKS SECTION ===== -->
+    <section class="products-section" id="lipsticks">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ Colour Your World</p>
+                <h2 class="section-title">Luxurious Lipsticks</h2>
+                <p class="section-desc">From classic reds to trendy nudes — our lipsticks deliver rich colour,
+                    long-lasting wear, and a kiss of moisturisation.</p>
+            </div>
+            <div class="collection-showcase">
+                <div class="showcase-image">
+                    <img src="lipstick_collection.png" alt="Lipstick Collection" />
+                    <div class="showcase-badge">Best Seller</div>
+                </div>
+                <div class="showcase-info">
+                    <h3>The Signature Lip Collection</h3>
+                    <p>Our crown jewel — a curated selection of 30+ shades spanning matte, satin, gloss, and metallic
+                        finishes. Infused with Vitamin E and hyaluronic acid for all-day comfort.</p>
+                    <ul class="feature-list">
+                        <li>✓ 12-hour long-lasting formula</li>
+                        <li>✓ Moisturising & hydrating</li>
+                        <li>✓ Vegan & Cruelty-free</li>
+                        <li>✓ Transfer-proof technology</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="products-grid" id="lipstickGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== MAKEUP SECTION ===== -->
+    <section class="products-section alt-section" id="makeup">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ Full Face Glam</p>
+                <h2 class="section-title">Premium Makeup</h2>
+                <p class="section-desc">Professional-grade makeup products that blend effortlessly for a flawless,
+                    camera-ready finish every single day.</p>
+            </div>
+            <div class="collection-showcase reverse">
+                <div class="showcase-image">
+                    <img src="makeup_collection.png" alt="Makeup Collection" />
+                    <div class="showcase-badge new-badge">New Arrivals</div>
+                </div>
+                <div class="showcase-info">
+                    <h3>The Complete Glam Kit</h3>
+                    <p>From the perfect foundation shade to a dazzling eyeshadow palette — our makeup range covers every
+                        step of your beauty routine with professional results.</p>
+                    <ul class="feature-list">
+                        <li>✓ Buildable coverage</li>
+                        <li>✓ Sweat & humidity resistant</li>
+                        <li>✓ Dermatologist tested</li>
+                        <li>✓ Suitable for all skin tones</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="products-grid" id="makeupGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== BANNER PROMO ===== -->
+    <section class="promo-banner">
+        <div class="promo-content">
+            <p class="promo-label">Limited Time Offer</p>
+            <h2>Get 30% OFF on Your First Order</h2>
+            <p>Use code <strong>GLOWLUX30</strong> at checkout</p>
+            <a href="#lipsticks" class="btn btn-white">Shop the Sale</a>
+        </div>
+    </section>
+
+    <!-- ===== SOAPS SECTION ===== -->
+    <section class="products-section" id="soaps">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ Pure Skin Indulgence</p>
+                <h2 class="section-title">Artisan Soaps</h2>
+                <p class="section-desc">Handcrafted with the finest natural ingredients. Our artisan soaps nourish,
+                    cleanse, and leave your skin feeling silky smooth.</p>
+            </div>
+            <div class="collection-showcase">
+                <div class="showcase-image">
+                    <img src="soap_collection.png" alt="Soap Collection" />
+                    <div class="showcase-badge natural-badge">100% Natural</div>
+                </div>
+                <div class="showcase-info">
+                    <h3>The Nature's Touch Collection</h3>
+                    <p>Each soap bar is lovingly handcrafted in small batches using cold-press techniques, preserving
+                        all the natural goodness of our plant-based ingredients.</p>
+                    <ul class="feature-list">
+                        <li>✓ Handcrafted in small batches</li>
+                        <li>✓ No harmful chemicals</li>
+                        <li>✓ pH balanced formula</li>
+                        <li>✓ Suitable for sensitive skin</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="products-grid" id="soapGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== SHAMPOOS SECTION ===== -->
+    <section class="products-section alt-section" id="shampoos">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ Hair That Shines</p>
+                <h2 class="section-title">Premium Shampoos</h2>
+                <p class="section-desc">Salon-quality shampoos and conditioners that repair, nourish, and strengthen
+                    your hair from root to tip.</p>
+            </div>
+            <div class="collection-showcase reverse">
+                <div class="showcase-image">
+                    <img src="shampoo_collection.png" alt="Shampoo Collection" />
+                    <div class="showcase-badge hair-badge">Salon Grade</div>
+                </div>
+                <div class="showcase-info">
+                    <h3>The Luxe Hair Care Range</h3>
+                    <p>From frizz control to intense repair — our shampoo line covers every hair concern. Infused with
+                        argan oil, keratin, and botanical extracts for visibly healthy hair.</p>
+                    <ul class="feature-list">
+                        <li>✓ Sulfate & paraben free</li>
+                        <li>✓ Suitable for all hair types</li>
+                        <li>✓ Repairs damaged hair</li>
+                        <li>✓ Eco-friendly packaging</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="products-grid" id="shampooGrid"></div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ What Our Customers Say</p>
+                <h2 class="section-title">Real Glow Stories</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Velvet Red lipstick is absolutely stunning! It lasts all day and feels so moisturising. I've
+                        tried many brands but GlowLux is by far the best!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">P</div>
+                        <div>
+                            <strong>Priya Sharma</strong>
+                            <span>Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured-testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"I ordered the Rose Glow soap set as a gift and my friend absolutely loves it! The packaging is
+                        gorgeous and the soap smells divine. Will definitely order again."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div>
+                            <strong>Ananya Verma</strong>
+                            <span>Delhi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The Argan Oil shampoo transformed my dry, frizzy hair in just 2 weeks. My hair has never felt
+                        this soft and smooth. Highly recommend to everyone!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">R</div>
+                        <div>
+                            <strong>Roshni Patel</strong>
+                            <span>Ahmedabad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT STRIP ===== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="section-label">✦ Our Philosophy</p>
+                    <h2>Beauty Without Compromise</h2>
+                    <p>At GlowLux, we believe that great beauty products should be luxurious, effective, and
+                        responsible. Since our founding, we've been committed to creating formulas that perform
+                        beautifully while respecting your skin and the planet.</p>
+                    <p>Every ingredient is carefully sourced, every formula is dermatologist-tested, and every product
+                        is proudly cruelty-free and vegan.</p>
+                    <div class="about-badges">
+                        <span class="badge">🌿 Vegan</span>
+                        <span class="badge">🐰 Cruelty Free</span>
+                        <span class="badge">🌍 Eco Friendly</span>
+                        <span class="badge">🔬 Dermatologist Tested</span>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">✦</div>
+                        <div>
+                            <h4>Premium Ingredients</h4>
+                            <p>We source only the finest botanical and clinically proven ingredients from around the
+                                world.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✦</div>
+                        <div>
+                            <h4>Sustainable Packaging</h4>
+                            <p>Our packaging is made from recycled materials and is fully recyclable to minimise our
+                                impact.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✦</div>
+                        <div>
+                            <h4>Expert Formulation</h4>
+                            <p>Each formula is developed by our team of expert cosmetic chemists and skin specialists.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">✦ Get In Touch</p>
+                <h2 class="section-title">We'd Love to Hear From You</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>GlowLux Beauty House, 42 Rose Avenue, Mumbai – 400001, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210</p>
+                            <p>Mon – Sat, 9AM – 7PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@glowlux.in</p>
+                            <p>We reply within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" placeholder="Your first name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" placeholder="Your last name" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option>Product Inquiry</option>
+                            <option>Order Support</option>
+                            <option>Returns & Exchange</option>
+                            <option>Wholesale</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message ✦</button>
+                    <div class="form-success" id="formSuccess">✓ Message sent! We'll get back to you soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CART SIDEBAR ===== -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart <span class="cart-count-badge" id="cartCountBadge">0</span></h3>
+            <button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <div class="empty-icon">🛒</div>
+                <p>Your cart is empty</p>
+                <a href="#lipsticks" onclick="closeCart()" class="btn btn-primary">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <button class="btn btn-primary full-width" onclick="checkout()">Proceed to Checkout →</button>
+        </div>
+    </div>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">✦ GlowLux</a>
+                    <p>Premium beauty for every skin tone, every mood, every occasion. Because you deserve nothing but
+                        the best.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Pinterest">📌</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#lipsticks">Lipsticks</a></li>
+                        <li><a href="#makeup">Makeup</a></li>
+                        <li><a href="#soaps">Soaps</a></li>
+                        <li><a href="#shampoos">Shampoos</a></li>
+                        <li><a href="#lipsticks">New Arrivals</a></li>
+                        <li><a href="#lipsticks">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers, beauty tips, and new launches.</p>
+                    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess">✓ Subscribed! Welcome to GlowLux ✦</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 GlowLux Beauty. All rights reserved. Made with 💗 in India.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
